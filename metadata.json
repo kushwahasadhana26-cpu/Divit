@@ -1,0 +1,6 @@
+{
+  "name": "Amazon-Style E-Commerce",
+  "description": "A modern Amazon-style e-commerce platform featuring user authentication, product search, categories, shopping cart, wishlist, order tracking, admin dashboard, Razorpay checkout, and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
